@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Pokedex</string>
+
+    <!-- Login -->
+    <string name="login_title">Pokédex</string>
+    <string name="login_subtitle">Sign in to continue</string>
+    <string name="login_username">Username</string>
+    <string name="login_password">Password</string>
+    <string name="login_button">Log in</string>
+    <string name="login_error_empty_username">Enter your username</string>
+    <string name="login_error_empty_password">Enter your password</string>
+    <string name="login_error_invalid_credentials">Wrong username or password</string>
+
+    <!-- Home: bottom navigation tabs (labels as in README §4) -->
+    <string name="tab_pokemon">Pokémon</string>
+    <string name="tab_favorites">Favoritos</string>
+
+    <!-- Errors and retry (shared by the screens that load data) -->
+    <string name="error_no_connection">No internet connection. Check your connection and try again.</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="retry">Retry</string>
+
+    <!-- Placeholder until the Favoritos tab gets real content (Session 6) -->
+    <string name="favorites_placeholder">Your favorite Pokémon will appear here</string>
+</resources>
